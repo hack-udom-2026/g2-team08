@@ -8,6 +8,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 12px;
+  background: linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)), url("teetee.jpg") center / cover no-repeat;
 }
 
 button {
@@ -28,3 +29,4 @@ li button {
   background-color: #f44336;
   padding: 4px 10px;
 }
+
